@@ -1,0 +1,255 @@
+# do sim.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 17:08:38 on Dec 04,2025
+# vcom -reportprogress 300 -93 -work work ../../src/synchronizer_8bit.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling entity synchronizer_8bit
+# -- Compiling architecture beh of synchronizer_8bit
+# End time: 17:08:39 on Dec 04,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 17:08:39 on Dec 04,2025
+# vcom -reportprogress 300 -93 -work work ../../src/rising_edge_synchronizer.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling entity rising_edge_synchronizer
+# -- Compiling architecture beh of rising_edge_synchronizer
+# End time: 17:08:39 on Dec 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 17:08:39 on Dec 04,2025
+# vcom -reportprogress 300 -93 -work work ../../src/bin_to_bcd.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling entity bin_to_bcd
+# -- Compiling architecture beh of bin_to_bcd
+# End time: 17:08:39 on Dec 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 17:08:39 on Dec 04,2025
+# vcom -reportprogress 300 -93 -work work ../../src/alu.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling entity alu
+# -- Compiling architecture beh of alu
+# End time: 17:08:39 on Dec 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 17:08:39 on Dec 04,2025
+# vcom -reportprogress 300 -93 -work work ../../src/calculator.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling entity calculator
+# -- Compiling architecture beh of calculator
+# End time: 17:08:39 on Dec 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 17:08:39 on Dec 04,2025
+# vcom -reportprogress 300 -93 -work work ../../src/memory.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling entity memory
+# -- Compiling architecture arch of memory
+# End time: 17:08:39 on Dec 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 17:08:39 on Dec 04,2025
+# vcom -reportprogress 300 -93 -work work ../../src/components.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling package components
+# End time: 17:08:39 on Dec 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 17:08:39 on Dec 04,2025
+# vcom -reportprogress 300 -93 -work work ../../src/top.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading package components
+# -- Compiling entity top
+# -- Compiling architecture structural of top
+# End time: 17:08:39 on Dec 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 17:08:39 on Dec 04,2025
+# vcom -reportprogress 300 -93 -work work ../../src/seven_seg.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling entity seven_seg
+# -- Compiling architecture beh of seven_seg
+# End time: 17:08:39 on Dec 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 17:08:39 on Dec 04,2025
+# vcom -reportprogress 300 -93 -work work ../src/top_tb.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling entity top_tb
+# -- Compiling architecture testbench of top_tb
+# End time: 17:08:39 on Dec 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -voptargs=""+acc"" -msgmode both top_tb 
+# Start time: 17:08:39 on Dec 04,2025
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.numeric_std(body)
+# Loading work.top_tb(testbench)
+# Loading work.components
+# Loading work.top(structural)
+# Loading work.synchronizer_8bit(beh)
+# Loading work.rising_edge_synchronizer(beh)
+# Loading work.calculator(beh)
+# Loading work.memory(arch)
+# Loading work.alu(beh)
+# Loading work.bin_to_bcd(beh)
+# Loading work.seven_seg(beh)
+# Running wave.do...
+# ** Note: Starting testbench...
+#    Time: 0 ps  Iteration: 0  Instance: /top_tb
+# ** Warning: NUMERIC_STD.">": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 0  Instance: /top_tb/dut/bcd_converter
+# ** Warning: NUMERIC_STD.">": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 0  Instance: /top_tb/dut/bcd_converter
+# ** Warning: NUMERIC_STD.">": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 0  Instance: /top_tb/dut/bcd_converter
+# ** Warning: NUMERIC_STD.">": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 0  Instance: /top_tb/dut/bcd_converter
+# ** Warning: NUMERIC_STD.">": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 0  Instance: /top_tb/dut/bcd_converter
+# ** Warning: NUMERIC_STD.">": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 0  Instance: /top_tb/dut/bcd_converter
+# ** Warning: NUMERIC_STD.">": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 0  Instance: /top_tb/dut/bcd_converter
+# ** Warning: NUMERIC_STD.">": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 0  Instance: /top_tb/dut/bcd_converter
+# ** Warning: NUMERIC_STD.">": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 0  Instance: /top_tb/dut/bcd_converter
+# ** Warning: NUMERIC_STD.">": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 0  Instance: /top_tb/dut/bcd_converter
+# ** Warning: NUMERIC_STD.">": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 0  Instance: /top_tb/dut/bcd_converter
+# ** Warning: NUMERIC_STD.">": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 0  Instance: /top_tb/dut/bcd_converter
+# ** Warning: NUMERIC_STD.">": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 0  Instance: /top_tb/dut/bcd_converter
+# ** Warning: NUMERIC_STD.">": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 0  Instance: /top_tb/dut/bcd_converter
+# ** Warning: NUMERIC_STD.">": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 0  Instance: /top_tb/dut/bcd_converter
+# ** Warning: NUMERIC_STD.">": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 0  Instance: /top_tb/dut/bcd_converter
+# ** Warning: NUMERIC_STD.">": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 0  Instance: /top_tb/dut/bcd_converter
+# ** Warning: NUMERIC_STD.">": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 0  Instance: /top_tb/dut/bcd_converter
+# ** Warning: NUMERIC_STD.">": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 0  Instance: /top_tb/dut/bcd_converter
+# ** Warning: NUMERIC_STD.">": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 0  Instance: /top_tb/dut/bcd_converter
+# ** Warning: NUMERIC_STD.">": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 0  Instance: /top_tb/dut/bcd_converter
+# ** Warning: NUMERIC_STD.">": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 1  Instance: /top_tb/dut/bcd_converter
+# ** Warning: NUMERIC_STD.">": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 1  Instance: /top_tb/dut/bcd_converter
+# ** Warning: NUMERIC_STD.">": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 1  Instance: /top_tb/dut/bcd_converter
+# ** Warning: NUMERIC_STD.">": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 1  Instance: /top_tb/dut/bcd_converter
+# ** Warning: NUMERIC_STD.">": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 1  Instance: /top_tb/dut/bcd_converter
+# ** Warning: NUMERIC_STD.">": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 1  Instance: /top_tb/dut/bcd_converter
+# ** Warning: NUMERIC_STD.">": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 1  Instance: /top_tb/dut/bcd_converter
+# ** Warning: NUMERIC_STD.">": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 1  Instance: /top_tb/dut/bcd_converter
+# ** Warning: NUMERIC_STD.">": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 1  Instance: /top_tb/dut/bcd_converter
+# ** Warning: NUMERIC_STD.">": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 1  Instance: /top_tb/dut/bcd_converter
+# ** Note: Test 1: Add 10 to accumulator (0 + 10 = 10)
+#    Time: 100 ns  Iteration: 0  Instance: /top_tb
+# ** Note: Test 2: Add 5 to accumulator (10 + 5 = 15)
+#    Time: 270 ns  Iteration: 0  Instance: /top_tb
+# ** Note: Test 3: Subtract 3 from accumulator (15 - 3 = 12)
+#    Time: 440 ns  Iteration: 0  Instance: /top_tb
+# ** Note: Test 4: Multiply accumulator by 2 (12 * 2 = 24)
+#    Time: 610 ns  Iteration: 0  Instance: /top_tb
+# ** Note: Test 5: Divide accumulator by 4 (24 / 4 = 6)
+#    Time: 780 ns  Iteration: 0  Instance: /top_tb
+# ** Note: Test 6: Save accumulator to memory address 0
+#    Time: 950 ns  Iteration: 0  Instance: /top_tb
+# ** Error: DIV, MOD, or REM by zero
+#    Time: 975 ns  Iteration: 1  Instance: /top_tb/dut/calc_inst/alu_inst
+# ** Error: DIV, MOD, or REM by zero
+#    Time: 985 ns  Iteration: 1  Instance: /top_tb/dut/calc_inst/alu_inst
+# ** Error: DIV, MOD, or REM by zero
+#    Time: 995 ns  Iteration: 1  Instance: /top_tb/dut/calc_inst/alu_inst
+# ** Error: DIV, MOD, or REM by zero
+#    Time: 1005 ns  Iteration: 1  Instance: /top_tb/dut/calc_inst/alu_inst
+# ** Error: DIV, MOD, or REM by zero
+#    Time: 1015 ns  Iteration: 1  Instance: /top_tb/dut/calc_inst/alu_inst
+# ** Error: DIV, MOD, or REM by zero
+#    Time: 1025 ns  Iteration: 1  Instance: /top_tb/dut/calc_inst/alu_inst
+# ** Error: DIV, MOD, or REM by zero
+#    Time: 1035 ns  Iteration: 1  Instance: /top_tb/dut/calc_inst/alu_inst
+# ** Error: DIV, MOD, or REM by zero
+#    Time: 1045 ns  Iteration: 1  Instance: /top_tb/dut/calc_inst/alu_inst
+# ** Error: DIV, MOD, or REM by zero
+#    Time: 1055 ns  Iteration: 1  Instance: /top_tb/dut/calc_inst/alu_inst
+# ** Error: DIV, MOD, or REM by zero
+#    Time: 1065 ns  Iteration: 1  Instance: /top_tb/dut/calc_inst/alu_inst
+# ** Error: DIV, MOD, or REM by zero
+#    Time: 1075 ns  Iteration: 1  Instance: /top_tb/dut/calc_inst/alu_inst
+# ** Error: DIV, MOD, or REM by zero
+#    Time: 1085 ns  Iteration: 1  Instance: /top_tb/dut/calc_inst/alu_inst
+# ** Error: DIV, MOD, or REM by zero
+#    Time: 1095 ns  Iteration: 1  Instance: /top_tb/dut/calc_inst/alu_inst
+# ** Error: DIV, MOD, or REM by zero
+#    Time: 1105 ns  Iteration: 1  Instance: /top_tb/dut/calc_inst/alu_inst
+# ** Error: DIV, MOD, or REM by zero
+#    Time: 1115 ns  Iteration: 1  Instance: /top_tb/dut/calc_inst/alu_inst
+# ** Note: Test 7: Add 10 to accumulator (6 + 10 = 16)
+#    Time: 1120 ns  Iteration: 0  Instance: /top_tb
+# ** Error: DIV, MOD, or REM by zero
+#    Time: 1125 ns  Iteration: 1  Instance: /top_tb/dut/calc_inst/alu_inst
+# ** Error: DIV, MOD, or REM by zero
+#    Time: 1135 ns  Iteration: 1  Instance: /top_tb/dut/calc_inst/alu_inst
+# ** Note: Test 8: Save accumulator to memory address 1
+#    Time: 1290 ns  Iteration: 0  Instance: /top_tb
+# ** Note: Test 9: Switch to recall state
+#    Time: 1460 ns  Iteration: 0  Instance: /top_tb
+# ** Note: Test 10: Recall from memory address 0 (should be 6)
+#    Time: 1580 ns  Iteration: 0  Instance: /top_tb
+# ** Note: Test 11: Recall from memory address 1 (should be 16)
+#    Time: 1800 ns  Iteration: 0  Instance: /top_tb
+# ** Note: Test 12: Return to calculator state
+#    Time: 2020 ns  Iteration: 0  Instance: /top_tb
+# ** Note: Test 13: Reset system
+#    Time: 2140 ns  Iteration: 0  Instance: /top_tb
+# ** Note: Testbench complete!
+#    Time: 2290 ns  Iteration: 0  Instance: /top_tb
+# End time: 17:08:57 on Dec 04,2025, Elapsed time: 0:00:18
+# Errors: 17, Warnings: 31

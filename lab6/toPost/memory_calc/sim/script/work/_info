@@ -1,0 +1,399 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/Jacob/Downloads/CPET343_Labs/CPET343_Lab6-main/lab6/toPost/memory_calc/sim/script
+Ealu
+Z1 w1764644094
+Z2 DPx4 ieee 11 numeric_std 0 22 :ASDNFgHXf_ih3J@9F3Ze1
+Z3 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z4 DPx4 ieee 14 std_logic_1164 0 22 eNV`TJ_GofJTzYa?f<@Oe1
+R0
+Z5 8../../src/alu.vhd
+Z6 F../../src/alu.vhd
+l0
+L9
+VEF8jO9c]L6;C7dFDg2JZi0
+!s100 jHZ7ZS2I3L4<m8`6PdFjK2
+Z7 OV;C;10.5b;63
+31
+Z8 !s110 1764886119
+!i10b 1
+Z9 !s108 1764886119.000000
+Z10 !s90 -reportprogress|300|-93|-work|work|../../src/alu.vhd|
+Z11 !s107 ../../src/alu.vhd|
+!i113 1
+Z12 o-93 -work work
+Z13 tExplicit 1 CvgOpt 0
+Abeh
+R2
+R3
+R4
+DEx4 work 3 alu 0 22 EF8jO9c]L6;C7dFDg2JZi0
+l24
+L20
+VC;<>P=75JhhRfQBfNBLJf1
+!s100 niTJ3oN;?1ejUAzhZU;To0
+R7
+31
+R8
+!i10b 1
+R9
+R10
+R11
+!i113 1
+R12
+R13
+Ebin_to_bcd
+R1
+R2
+R3
+R4
+R0
+Z14 8../../src/bin_to_bcd.vhd
+Z15 F../../src/bin_to_bcd.vhd
+l0
+L5
+VLWM_UkQEIB7;WaZi<fd=a3
+!s100 ;bYkhljVIHJmj2CN^QVlg3
+R7
+31
+R8
+!i10b 1
+R9
+Z16 !s90 -reportprogress|300|-93|-work|work|../../src/bin_to_bcd.vhd|
+Z17 !s107 ../../src/bin_to_bcd.vhd|
+!i113 1
+R12
+R13
+Abeh
+R2
+R3
+R4
+DEx4 work 10 bin_to_bcd 0 22 LWM_UkQEIB7;WaZi<fd=a3
+l15
+L14
+VkE7e5O^L@2b37g:X4@@C01
+!s100 n6WMKWFkkX:FWJYlD:n2<1
+R7
+31
+R8
+!i10b 1
+R9
+R16
+R17
+!i113 1
+R12
+R13
+Ecalculator
+Z18 w1764886016
+R2
+R3
+R4
+R0
+Z19 8../../src/calculator.vhd
+Z20 F../../src/calculator.vhd
+l0
+L6
+V[6SNEIOz4W]c8MWKk1T?W1
+!s100 bFSPJQDiK;l8ndhh]0b>43
+R7
+31
+R8
+!i10b 1
+R9
+Z21 !s90 -reportprogress|300|-93|-work|work|../../src/calculator.vhd|
+Z22 !s107 ../../src/calculator.vhd|
+!i113 1
+R12
+R13
+Abeh
+R2
+R3
+R4
+DEx4 work 10 calculator 0 22 [6SNEIOz4W]c8MWKk1T?W1
+l64
+L20
+V4lYK]M06oQAH;nlTkRB>i3
+!s100 KMH^RbZf]mdfeBA@AOj5N1
+R7
+31
+R8
+!i10b 1
+R9
+R21
+R22
+!i113 1
+R12
+R13
+Pcomponents
+R2
+R3
+R4
+w1764886027
+R0
+8../../src/components.vhd
+F../../src/components.vhd
+l0
+L8
+V4eTnLAneo`T^IH=3]`AIM3
+!s100 HaH:>OoBM_VYkiUIGAWRk3
+R7
+31
+R8
+!i10b 1
+R9
+!s90 -reportprogress|300|-93|-work|work|../../src/components.vhd|
+!s107 ../../src/components.vhd|
+!i113 1
+R12
+R13
+Ememory
+Z23 w1764885468
+R2
+R3
+R4
+R0
+Z24 8../../src/memory.vhd
+Z25 F../../src/memory.vhd
+l0
+L5
+VWZ=a1X3ZBThebbD^D[XMo0
+!s100 ]f4nn?9l@?hBl4ZJ]V@nH0
+R7
+31
+R8
+!i10b 1
+R9
+Z26 !s90 -reportprogress|300|-93|-work|work|../../src/memory.vhd|
+Z27 !s107 ../../src/memory.vhd|
+!i113 1
+R12
+R13
+Aarch
+R2
+R3
+R4
+DEx4 work 6 memory 0 22 WZ=a1X3ZBThebbD^D[XMo0
+l20
+L15
+V`W7Gkb5Ng5C1]=a8Bg<R`3
+!s100 FVMO5?[9:RX27S?9LfDPm2
+R7
+31
+R8
+!i10b 1
+R9
+R26
+R27
+!i113 1
+R12
+R13
+Erising_edge_synchronizer
+R1
+R3
+R4
+R0
+Z28 8../../src/rising_edge_synchronizer.vhd
+Z29 F../../src/rising_edge_synchronizer.vhd
+l0
+L8
+V7^gf[0AcMz;oFDKIj=b3N3
+!s100 8>=9Tc6dAVdENebjXiG<30
+R7
+31
+R8
+!i10b 1
+R9
+Z30 !s90 -reportprogress|300|-93|-work|work|../../src/rising_edge_synchronizer.vhd|
+Z31 !s107 ../../src/rising_edge_synchronizer.vhd|
+!i113 1
+R12
+R13
+Abeh
+R3
+R4
+DEx4 work 24 rising_edge_synchronizer 0 22 7^gf[0AcMz;oFDKIj=b3N3
+l23
+L17
+V3[Zc:cd7cKK`Uk6V^JOA[0
+!s100 @e1I9@Enc4[;L5b`c?VdR2
+R7
+31
+R8
+!i10b 1
+R9
+R30
+R31
+!i113 1
+R12
+R13
+Eseven_seg
+R1
+R3
+R4
+R0
+Z32 8../../src/seven_seg.vhd
+Z33 F../../src/seven_seg.vhd
+l0
+L9
+V[T20H;:7SC<o92WQ0^`Eg3
+!s100 =338]7n:W3SWT=]PlS79P1
+R7
+31
+R8
+!i10b 1
+R9
+Z34 !s90 -reportprogress|300|-93|-work|work|../../src/seven_seg.vhd|
+Z35 !s107 ../../src/seven_seg.vhd|
+!i113 1
+R12
+R13
+Abeh
+R3
+R4
+DEx4 work 9 seven_seg 0 22 [T20H;:7SC<o92WQ0^`Eg3
+l20
+L19
+ViJ<igGKJCmFj^8>Ib[b9m1
+!s100 Em]?GacNI4JAK<i=S<5Em3
+R7
+31
+R8
+!i10b 1
+R9
+R34
+R35
+!i113 1
+R12
+R13
+Esynchronizer_8bit
+R1
+R2
+R3
+R4
+R0
+Z36 8../../src/synchronizer_8bit.vhd
+Z37 F../../src/synchronizer_8bit.vhd
+l0
+L5
+VOmib07DP31]@AEJT3fcP]1
+!s100 5QMAJMHZh3R@<8XDSaX261
+R7
+31
+R8
+!i10b 1
+Z38 !s108 1764886118.000000
+Z39 !s90 -reportprogress|300|-93|-work|work|../../src/synchronizer_8bit.vhd|
+Z40 !s107 ../../src/synchronizer_8bit.vhd|
+!i113 1
+R12
+R13
+Abeh
+R2
+R3
+R4
+DEx4 work 17 synchronizer_8bit 0 22 Omib07DP31]@AEJT3fcP]1
+l22
+L17
+VIggHmL53T`Qg3RT]^EhnM1
+!s100 DgF]MJHX:YnC?0QzY3cW=3
+R7
+31
+R8
+!i10b 1
+R38
+R39
+R40
+!i113 1
+R12
+R13
+Etop
+Z41 w1764886014
+Z42 DPx4 work 10 components 0 22 4eTnLAneo`T^IH=3]`AIM3
+R2
+R3
+R4
+R0
+Z43 8../../src/top.vhd
+Z44 F../../src/top.vhd
+l0
+L9
+V`=YJMTho0MM1N8`BcKUL62
+!s100 0QQMm>6]?2Kac4e37h3LH0
+R7
+31
+R8
+!i10b 1
+R9
+Z45 !s90 -reportprogress|300|-93|-work|work|../../src/top.vhd|
+Z46 !s107 ../../src/top.vhd|
+!i113 1
+R12
+R13
+Astructural
+R42
+R2
+R3
+R4
+DEx4 work 3 top 0 22 `=YJMTho0MM1N8`BcKUL62
+l38
+L25
+VRUhjOW_aoN`10jD^fL6O;1
+!s100 TE_3Zz3N0C30VT3=D`fz^1
+R7
+31
+R8
+!i10b 1
+R9
+R45
+R46
+!i113 1
+R12
+R13
+Etop_tb
+Z47 w1764886102
+R2
+R3
+R4
+R0
+Z48 8../src/top_tb.vhd
+Z49 F../src/top_tb.vhd
+l0
+L8
+Vm:g36EdQiNjC3bXzEBAGz0
+!s100 oF3L3IEL:W[I>0@QaHYMK0
+R7
+31
+R8
+!i10b 1
+R9
+Z50 !s90 -reportprogress|300|-93|-work|work|../src/top_tb.vhd|
+Z51 !s107 ../src/top_tb.vhd|
+!i113 1
+R12
+R13
+Atestbench
+R2
+R3
+R4
+Z52 DEx4 work 6 top_tb 0 22 m:g36EdQiNjC3bXzEBAGz0
+l49
+L11
+VV72NdEN8n1PTjXg<BdPjD1
+!s100 WIiSYR76M0Wj5>oZPd2[02
+R7
+31
+R8
+!i10b 1
+R9
+R50
+R51
+!i113 1
+R12
+R13
